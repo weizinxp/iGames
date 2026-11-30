@@ -25,6 +25,14 @@
     "categoria": "Puzzle",
     "thumb": "assets/thumbs/campo-minado.jpg",
     "caminho": "jogos/campo-minado/index.html"
+  },
+  {
+    "id": "travinha",
+    "nome": "Travinha",
+    "descricao": "Tycoon de campinhos de futebol: compre terrenos, monte campos, organize peladas e torneios, funde seu clube e construa o Estádio Oficial.",
+    "autor": "kabrants",
+    "categoria": "Estratégia",
+    "thumb": "assets/thumbs/travinha.jpg",
+    "caminho": "jogos/travinha/index.html"
   }
 ]
-
